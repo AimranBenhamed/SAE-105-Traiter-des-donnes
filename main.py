@@ -19,7 +19,7 @@ def extraire_donnees(dossier):
             resultats.append({
                 'DEPARTEMENT': ligne['NUM_POSTE'][:2],
                 'NUM_POSTE': ligne['NUM_POSTE'],
-                'NOM_USUEL': ligne['NOM_USUEL'],
+                'NOM_COMMUNE': ligne['NOM_USUEL'],
                 'AAAAMMJJ': ligne['AAAAMMJJ'],
                 'TX': ligne['TX'],
             })
